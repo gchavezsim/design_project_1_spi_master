@@ -1,0 +1,51 @@
+# ==========================================
+# Vivado VHDL Project
+# ==========================================
+
+# Vivado temporary directories
+.Xil/
+*.cache/
+*.hw/
+*.runs/
+*.sim/
+*.ip_user_files/
+
+# Vivado logs and journals
+*.log
+*.jou
+*.backup.log
+*.backup.jou
+*.str
+
+# Vivado temporary files
+*.tmp
+*.bak
+*.backup
+*.dmp
+
+# Generated simulation files
+*.vcd
+*.wdb
+*.vpd
+
+# Generated FPGA programming files
+*.bit
+*.bin
+*.ltx
+
+# Editor files
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# ================================================
+# NOTE TO SELF: THESE ARE NEEDED TO RUN THE PROJECT
+# =================================================
+
+# VHDL source files (*.vhd, *.vhdl)
+# Vivado project files (*.xpr)
+# Constraints (*.xdc)
+# Testbenches
+# Custom IP repositories (ip_repo/)
+# Waveform configurations (*.wcfg)
